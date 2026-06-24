@@ -1,0 +1,99 @@
+REF_AREA,REF_AREA_LABEL,INDICATOR,INDICATOR_LABEL,SCHOOL_TYPE_CODE,SCHOOL_TYPE_LABEL,SEX_CODE,SEX_LABEL,TIME_PERIOD,UNIT_MEASURE,UNIT_MEASURE_LABEL,OBS_VALUE
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,_T,Total,2017,PERSON,Persons,3614004
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2017,PERSON,Persons,1783151
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2017,PERSON,Persons,1830853
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2017,PT,Percent,49.3
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2017,PT,Percent,50.7
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,_T,Total,2018,PERSON,Persons,3619871
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2018,PERSON,Persons,1786491
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2018,PERSON,Persons,1833380
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2018,PT,Percent,49.4
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2018,PT,Percent,50.6
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,_T,Total,2019,PERSON,Persons,3750252
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2019,PERSON,Persons,1854214
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2019,PERSON,Persons,1896038
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2019,PT,Percent,49.4
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2019,PT,Percent,50.6
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,_T,Total,2020,PERSON,Persons,4029848
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2020,PERSON,Persons,1975737
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2020,PERSON,Persons,2054111
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2020,PT,Percent,49
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2020,PT,Percent,51
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,_T,Total,2021,PERSON,Persons,4159782
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2021,PERSON,Persons,2050664
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2021,PERSON,Persons,2109118
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2021,PT,Percent,49.3
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2021,PT,Percent,50.7
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,_T,Total,2022,PERSON,Persons,4456419
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2022,PERSON,Persons,2209396
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2022,PERSON,Persons,2247023
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2022,PT,Percent,49.6
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2022,PT,Percent,50.4
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,_T,Total,2023,PERSON,Persons,4766125
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2023,PERSON,Persons,2364153
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2023,PERSON,Persons,2401972
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,M,Male,2023,PT,Percent,49.6
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,_T,All schools,F,Female,2023,PT,Percent,50.4
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,_T,Total,2017,PERSON,Persons,1098480
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,M,Male,2017,PERSON,Persons,546970
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,F,Female,2017,PERSON,Persons,551510
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,_T,Total,2018,PERSON,Persons,1110454
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,M,Male,2018,PERSON,Persons,556061
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,F,Female,2018,PERSON,Persons,554393
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,_T,Total,2019,PERSON,Persons,1171768
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,M,Male,2019,PERSON,Persons,588029
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,F,Female,2019,PERSON,Persons,583739
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,_T,Total,2020,PERSON,Persons,1506280
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,M,Male,2020,PERSON,Persons,745710
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,F,Female,2020,PERSON,Persons,760570
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,_T,Total,2021,PERSON,Persons,1590690
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,M,Male,2021,PERSON,Persons,792307
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,F,Female,2021,PERSON,Persons,798383
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,_T,Total,2022,PERSON,Persons,1725647
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,M,Male,2022,PERSON,Persons,862398
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,F,Female,2022,PERSON,Persons,863249
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,_T,Total,2023,PERSON,Persons,1879240
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,M,Male,2023,PERSON,Persons,936801
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PUB,Public schools,F,Female,2023,PERSON,Persons,942439
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,_T,Total,2017,PERSON,Persons,2149617
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,M,Male,2017,PERSON,Persons,1050577
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,F,Female,2017,PERSON,Persons,1099040
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,_T,Total,2018,PERSON,Persons,2159576
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,M,Male,2018,PERSON,Persons,1056498
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,F,Female,2018,PERSON,Persons,1103078
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,_T,Total,2019,PERSON,Persons,2189152
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,M,Male,2019,PERSON,Persons,1071594
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,F,Female,2019,PERSON,Persons,1117558
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,_T,Total,2020,PERSON,Persons,2134012
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,M,Male,2020,PERSON,Persons,1036099
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,F,Female,2020,PERSON,Persons,1097913
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,_T,Total,2021,PERSON,Persons,2169708
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,M,Male,2021,PERSON,Persons,1058085
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,F,Female,2021,PERSON,Persons,1111623
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,_T,Total,2022,PERSON,Persons,2299765
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,M,Male,2022,PERSON,Persons,1129641
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,F,Female,2022,PERSON,Persons,1170124
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,_T,Total,2023,PERSON,Persons,2411376
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,M,Male,2023,PERSON,Persons,1186399
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,GOV_SUB,Government subsidized schools,F,Female,2023,PERSON,Persons,1224977
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,_T,Total,2017,PERSON,Persons,365907
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,M,Male,2017,PERSON,Persons,185604
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,F,Female,2017,PERSON,Persons,180303
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,_T,Total,2018,PERSON,Persons,349841
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,M,Male,2018,PERSON,Persons,173932
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,F,Female,2018,PERSON,Persons,175909
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,_T,Total,2019,PERSON,Persons,389332
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,M,Male,2019,PERSON,Persons,194591
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,F,Female,2019,PERSON,Persons,194741
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,_T,Total,2020,PERSON,Persons,389556
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,M,Male,2020,PERSON,Persons,193928
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,F,Female,2020,PERSON,Persons,195628
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,_T,Total,2021,PERSON,Persons,399384
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,M,Male,2021,PERSON,Persons,200272
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,F,Female,2021,PERSON,Persons,199112
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,_T,Total,2022,PERSON,Persons,431007
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,M,Male,2022,PERSON,Persons,217357
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,F,Female,2022,PERSON,Persons,213650
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,_T,Total,2023,PERSON,Persons,475509
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,M,Male,2023,PERSON,Persons,240953
+RWA,Rwanda,NISR_EDU_LEARNERS_001,Number of learners,PRI,Private schools,F,Female,2023,PERSON,Persons,234556

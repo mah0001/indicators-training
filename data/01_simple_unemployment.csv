@@ -1,0 +1,13 @@
+INDICATOR,INDICATOR_NAME,REF_AREA,REF_AREA_NAME,TIME_PERIOD,OBS_VALUE
+DEMO_UNEMP_RATE,Unemployment rate (%),RWA,Rwanda,2023-Q1,14.2
+DEMO_UNEMP_RATE,Unemployment rate (%),RWA,Rwanda,2023-Q2,14.0
+DEMO_UNEMP_RATE,Unemployment rate (%),RWA,Rwanda,2023-Q3,13.8
+DEMO_UNEMP_RATE,Unemployment rate (%),RWA,Rwanda,2023-Q4,13.5
+DEMO_UNEMP_RATE,Unemployment rate (%),KEN,Kenya,2023-Q1,5.8
+DEMO_UNEMP_RATE,Unemployment rate (%),KEN,Kenya,2023-Q2,5.7
+DEMO_UNEMP_RATE,Unemployment rate (%),KEN,Kenya,2023-Q3,5.6
+DEMO_UNEMP_RATE,Unemployment rate (%),KEN,Kenya,2023-Q4,5.5
+DEMO_UNEMP_RATE,Unemployment rate (%),UGA,Uganda,2023-Q1,2.9
+DEMO_UNEMP_RATE,Unemployment rate (%),UGA,Uganda,2023-Q2,2.8
+DEMO_UNEMP_RATE,Unemployment rate (%),UGA,Uganda,2023-Q3,2.7
+DEMO_UNEMP_RATE,Unemployment rate (%),UGA,Uganda,2023-Q4,2.6

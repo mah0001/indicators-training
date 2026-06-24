@@ -1,0 +1,13 @@
+INDICATOR,INDICATOR_NAME,REF_AREA,REF_AREA_NAME,SEX,SEX_LABEL,TIME_PERIOD,OBS_VALUE
+DEMO_ENROL_RATE,Net enrolment rate (%),RWA,Rwanda,M,Male,2022,92.1
+DEMO_ENROL_RATE,Net enrolment rate (%),RWA,Rwanda,F,Female,2022,93.4
+DEMO_ENROL_RATE,Net enrolment rate (%),RWA,Rwanda,_T,Total,2022,92.7
+DEMO_ENROL_RATE,Net enrolment rate (%),RWA,Rwanda,M,Male,2023,92.5
+DEMO_ENROL_RATE,Net enrolment rate (%),RWA,Rwanda,F,Female,2023,93.8
+DEMO_ENROL_RATE,Net enrolment rate (%),RWA,Rwanda,_T,Total,2023,93.1
+DEMO_ENROL_RATE,Net enrolment rate (%),KEN,Kenya,M,Male,2022,84.2
+DEMO_ENROL_RATE,Net enrolment rate (%),KEN,Kenya,F,Female,2022,85.1
+DEMO_ENROL_RATE,Net enrolment rate (%),KEN,Kenya,_T,Total,2022,84.6
+DEMO_ENROL_RATE,Net enrolment rate (%),KEN,Kenya,M,Male,2023,84.8
+DEMO_ENROL_RATE,Net enrolment rate (%),KEN,Kenya,F,Female,2023,85.6
+DEMO_ENROL_RATE,Net enrolment rate (%),KEN,Kenya,_T,Total,2023,85.2

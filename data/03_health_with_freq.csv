@@ -1,0 +1,9 @@
+INDICATOR,INDICATOR_NAME,REF_AREA,REF_AREA_NAME,FREQ,FREQ_LABEL,UNIT_MEASURE,UNIT_MEASURE_LABEL,TIME_PERIOD,OBS_VALUE
+DEMO_IMMUN_PCT,Immunization coverage (%),RWA,Rwanda,Q,Quarterly,PT,Percent,2023-Q1,95.2
+DEMO_IMMUN_PCT,Immunization coverage (%),RWA,Rwanda,Q,Quarterly,PT,Percent,2023-Q2,95.6
+DEMO_IMMUN_PCT,Immunization coverage (%),RWA,Rwanda,Q,Quarterly,PT,Percent,2023-Q3,96.1
+DEMO_IMMUN_PCT,Immunization coverage (%),RWA,Rwanda,Q,Quarterly,PT,Percent,2023-Q4,96.4
+DEMO_IMMUN_PCT,Immunization coverage (%),KEN,Kenya,Q,Quarterly,PT,Percent,2023-Q1,88.3
+DEMO_IMMUN_PCT,Immunization coverage (%),KEN,Kenya,Q,Quarterly,PT,Percent,2023-Q2,88.7
+DEMO_IMMUN_PCT,Immunization coverage (%),KEN,Kenya,Q,Quarterly,PT,Percent,2023-Q3,89.0
+DEMO_IMMUN_PCT,Immunization coverage (%),KEN,Kenya,Q,Quarterly,PT,Percent,2023-Q4,89.4
